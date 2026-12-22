@@ -63,7 +63,8 @@ The objective is to help HR teams identify employee retention challenges and sup
 
 ## Dashboard Preview
 
-![HR Analytics Dashboard](Dashboard_Preview.png)
+![HR Analytics Dashboard](HR ANALYTICS DASHBOARD.png)
+
 
 ## Project Credits
 
