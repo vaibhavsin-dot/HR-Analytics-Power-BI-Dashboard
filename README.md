@@ -60,10 +60,9 @@ The objective is to help HR teams identify employee retention challenges and sup
 - KPI Reporting
 - Business Intelligence
 - Data Storytelling
-
 ## Dashboard Preview
 
-![HR Analytics Dashboard](HR ANALYTICS DASHBOARD.png)
+![HR Analytics Dashboard](Dashboard_Preview.png)
 
 
 ## Project Credits
