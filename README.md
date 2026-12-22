@@ -1,6 +1,6 @@
- HR Analytics Dashboard | Power BI
+# HR Analytics Dashboard | Power BI
 
-  ##Project Overview
+## Project Overview
 
 This project presents an interactive HR Analytics Dashboard developed using Microsoft Power BI to analyze employee attrition, workforce demographics, salary distribution and job satisfaction.
 
@@ -68,3 +68,4 @@ The objective is to help HR teams identify employee retention challenges and sup
 ## Project Credits
 
 This project was developed as a hands-on learning project inspired by Rishabh Mishra's Power BI HR Analytics tutorial, with dashboard design and implementation practice.
+
